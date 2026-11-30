@@ -31,8 +31,6 @@ Ainda não sei tudo. O que eu sei é descobrir, e não entrego trabalho que eu n
   <img src="assets/repo-pitbox.svg" width="49%" alt="pitbox-api, in progress: management API for motorcycle repair shops with service orders, parts stock and PIX payments. Python, built in public.">
 </p>
 
-Also on the bench: [**Chameleon API**](https://github.com/gmoreno-dev/Chameleon-API), a FastAPI service that converts HTML, PDF, PNG and JPEG behind an API key.
-
 ### `$ cat stack.yml`
 
 <img src="assets/stack-icons.svg" width="100%" alt="Python, FastAPI, Node.js, Fastify, PostgreSQL, MySQL, Docker, Google Cloud, GitHub Actions, n8n, Linux">
