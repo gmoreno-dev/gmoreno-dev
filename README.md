@@ -27,8 +27,8 @@ Ainda não sei tudo. O que eu sei é descobrir, e não entrego trabalho que eu n
 
 **Experiência**
 
-- **Analista de Sistemas**, Gippo Consultoria, out 2024 a out 2026. Entrei como estagiário e fui efetivado em cerca de três meses.
 - **Queue Manager Auditor, Coding**, Outlier, desde out 2024. Entrei como colaborador e fui promovido. Audito código em Python, JavaScript e Java para projetos de IA.
+- **Analista de Sistemas**, Gippo Consultoria, out 2024 a out 2026. Entrei como estagiário e fui efetivado em cerca de três meses.
 - **Assistente de TI**, Clínica Dr. Rene Moura, set 2022 a mar 2024. Criei o sistema de chamados que reduziu o tempo de resposta.
 
 Curso Análise e Desenvolvimento de Sistemas na UNINTER, até 2027. O site completo está em [gabrielmoreno.dev/pt](https://gabrielmoreno.dev/pt/).
@@ -41,7 +41,7 @@ Curso Análise e Desenvolvimento de Sistemas na UNINTER, até 2027. O site compl
 <picture><source media="(max-width: 900px)" srcset="assets/code-narrow.svg"><img align="top" src="assets/code-wide.svg" width="100%" alt="Code you can open"></picture><a href="https://github.com/gmoreno-dev/Contabilidade-GIPPO"><picture><source media="(max-width: 900px)" srcset="assets/repo-gippo-narrow.svg"><img align="top" src="assets/repo-gippo-wide.svg" width="100%" alt="Contabilidade-GIPPO: the onboarding system above, from the inside. Case study in Node.js, Fastify and MySQL."></picture></a><a href="https://github.com/gmoreno-dev/OttoTV"><picture><source media="(max-width: 900px)" srcset="assets/repo-otto-narrow.svg"><img align="top" src="assets/repo-otto-wide.svg" width="100%" alt="OttoTV: turns an old laptop into a TV you control from your phone. It starts in 40 seconds, down from 77. Android TV, open source."></picture></a><a href="https://github.com/gmoreno-dev/umbit"><picture><source media="(max-width: 900px)" srcset="assets/repo-umbit-narrow.svg"><img align="top" src="assets/repo-umbit-wide.svg" width="100%" alt="umbit: an unofficial Spotify client for slow computers. A 10 MB file that opens in under a second. Rust, open source."></picture></a>
 </p>
 
-<p><a href="https://gabrielmoreno.dev/#experience"><picture><source media="(max-width: 900px)" srcset="assets/about-narrow.svg"><img src="assets/about-wide.svg" width="100%" alt="Experience. Systems Analyst at Gippo Consultoria, Oct 2024 to Oct 2026. Queue Manager Auditor, Coding, at Outlier since Oct 2024: I audit the code other people write for AI projects, in Python, JavaScript and Java. IT Assistant at Clínica Dr. Rene Moura, Sep 2022 to Mar 2024: built the ticketing system that cut response time. What I work with: Python, JavaScript, TypeScript, SQL, Java, FastAPI, Node.js, Fastify, Express, REST, JWT, OAuth, MySQL, PostgreSQL, Firestore, SQLite, Google Cloud, Azure, Docker, Coolify, Cloudflare, CI/CD, n8n, Power Automate, Microsoft Graph."></picture></a></p>
+<p><a href="https://gabrielmoreno.dev/#experience"><picture><source media="(max-width: 900px)" srcset="assets/about-narrow.svg"><img src="assets/about-wide.svg" width="100%" alt="Experience. Queue Manager Auditor, Coding, at Outlier since Oct 2024: I audit the code other people write for AI projects, in Python, JavaScript and Java. Systems Analyst at Gippo Consultoria, Oct 2024 to Oct 2026. IT Assistant at Clínica Dr. Rene Moura, Sep 2022 to Mar 2024: built the ticketing system that cut response time. What I work with: Python, JavaScript, TypeScript, SQL, Java, FastAPI, Node.js, Fastify, Express, REST, JWT, OAuth, MySQL, PostgreSQL, Firestore, SQLite, Google Cloud, Azure, Docker, Coolify, Cloudflare, CI/CD, n8n, Power Automate, Microsoft Graph."></picture></a></p>
 
 Studying Systems Analysis and Development at UNINTER until 2027. Native Portuguese, professional English.
 
